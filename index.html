@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d10">
+  <meta name="description" content="Portafolio de Sergio Berrocal Fuentes (GIOCALTES). Desarrollo de software, soporte TI y proyectos tecnológicos.">
+  <title>GIOCALTES® — Sergio Berrocal | Desarrollo & TI</title>
+  <link rel="icon" type="image/x-icon" href="/img/LogoGiocaltes.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="./js/particles.min.js" defer></script>
+  <script src="./js/particles-hero.js" defer></script>
+  <script src="./js/project-critical-mass.js" defer></script>
+  <script src="./js/project-mass-ring.js" defer></script>
+  <script type="module" src="./js/project-tunnel.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegación principal">
+      <a href="#inicio" class="brand" aria-label="GIOCALTES, ir al inicio">
+        <span class="brand-mark" aria-hidden="true">G<span>.</span></span>
+        <span class="brand-name">GIOCALTES<span class="brand-slashes">//</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li><a href="#skills" class="nav-link">Stack</a></li>
+        <li><a href="#experiencia" class="nav-link">Trayectoria</a></li>
+        <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+      </ul>
+      <a href="#contacto" class="nav-cta">Hablemos <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Abrir menú">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div id="js-particles" aria-hidden="true"></div>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow hero-eyebrow"><span class="live-dot"></span> PORTAFOLIO PERSONAL <span class="eyebrow-line"></span> 2026</div>
+          <p class="hero-intro">Hola, soy <strong>Sergio Berrocal Fuentes</strong> <span class="wave" aria-hidden="true">✳</span></p>
+          <h1 id="hero-title">Aprendo, <br>Desarrollo y <span class="hero-outline">Resuelvo</span><span class="hero-period">.</span></h1>
+          <p class="hero-subtitle">Desarrollador de software junior y técnico en TI, con conocimientos en programación, sistemas informáticos y redes. Siempre explorando nuevas tecnologías.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="docs/CV_Sergio Berrocal Fuentes.pdf" target="_blank" rel="noopener noreferrer">Descargar CV <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-socials">
+            <span>ENCUÉNTRAME EN</span>
+            <a href="https://github.com/SheshoBF006" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Sergio (abre en una pestaña nueva)">GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://www.linkedin.com/in/-giocaltes-/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Sergio (abre en una pestaña nueva)">LinkedIn <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="Ilustración de una ventana de código y estado del sistema">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="orbit-point orbit-point-one" aria-hidden="true"></div>
+          <div class="orbit-point orbit-point-two" aria-hidden="true"></div>
+          <div class="art-caption caption-top" aria-hidden="true">BUILDING / BETTER / THINGS</div>
+          <div class="code-window">
+            <div class="window-top">
+              <div class="window-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+              <span>about-me.js</span>
+              <span class="window-code-symbol">{ }</span>
+            </div>
+            <div class="code-lines" aria-hidden="true">
+              <div><span class="ln">01</span><span class="code-purple">const</span> <span class="code-white">sergio</span> <span class="code-soft">= {</span></div>
+              <div><span class="ln">02</span>&nbsp;&nbsp;<span class="code-blue">rol</span><span class="code-soft">:</span> <span class="code-lime">'Developer & IT'</span><span class="code-soft">,</span></div>
+              <div><span class="ln">03</span>&nbsp;&nbsp;<span class="code-blue">mentalidad</span><span class="code-soft">:</span> <span class="code-lime">'Curiosidad'</span><span class="code-soft">,</span></div>
+              <div><span class="ln">04</span>&nbsp;&nbsp;<span class="code-blue">skills</span><span class="code-soft">: [</span></div>
+              <div><span class="ln">05</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-lime">'Código'</span><span class="code-soft">,</span> <span class="code-lime">'Soporte'</span><span class="code-soft">,</span></div>
+              <div><span class="ln">06</span>&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-lime">'Soluciones'</span></div>
+              <div><span class="ln">07</span>&nbsp;&nbsp;<span class="code-soft">],</span></div>
+              <div><span class="ln">08</span>&nbsp;&nbsp;<span class="code-blue">aprendiendo</span><span class="code-soft">:</span> <span class="code-orange">true</span></div>
+              <div><span class="ln">09</span><span class="code-soft">};</span></div>
+              <div class="code-prompt"><span class="ln">10</span><span class="code-lime">❯</span> <span id="terminal-text">listo para crear_</span><span class="terminal-cursor"></span></div>
+            </div>
+            <div class="window-bottom"><span><i class="status-mini"></i> TODOS LOS SISTEMAS ACTIVOS</span><span>UTF-8 &nbsp; JS</span></div>
+          </div>
+          <!--<div class="floating-badge"><span class="badge-symbol">✦</span><span><strong>Siempre en progreso</strong><small>Aprender. Crear. Mejorar.</small></span></div> -->
+          <div class="art-caption caption-bottom" aria-hidden="true">GIOCALTES / SYSTEM 001</div>
+        </div>
+      </div>
+      <div class="container hero-bottom"><a href="#sobre-mi" class="scroll-cue"><span class="scroll-wheel" aria-hidden="true"></span> DESLIZA PARA EXPLORAR</a><span class="hero-index">01 <span>/</span> 06</span></div>
+    </section>
+
+    <!--<div class="marquee" aria-label="Tecnologías: JavaScript, Python, HTML, CSS, C Sharp, SQL, Docker y Linux">
+      <div class="marquee-track" aria-hidden="true">
+        <span>JAVASCRIPT <b>✳</b> PYTHON <b>✳</b> HTML & CSS <b>✳</b> C# <b>✳</b> SQL <b>✳</b> DOCKER <b>✳</b> LINUX <b>✳</b></span>
+        <span>JAVASCRIPT <b>✳</b> PYTHON <b>✳</b> HTML & CSS <b>✳</b> C# <b>✳</b> SQL <b>✳</b> DOCKER <b>✳</b> LINUX <b>✳</b></span>
+      </div>
+    </div> -->
+
+    <section class="section about-section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-kicker reveal"><span>01 / SOBRE MÍ</span><span class="kicker-line"></span><span>QUIÉN SOY</span></div>
+        <div class="about-layout">
+          <div class="about-main reveal">
+            <h2 class="section-title" id="about-title">Tecnología como<br><em>interés personal.</em></h2>
+            <p class="about-lead">Soy técnico en TI y desarrollador de software junior. Disfruto tanto construir una solución desde cero como encontrar ese pequeño error que nadie más había visto.</p>
+            <p class="body-copy">He trabajado en soporte técnico, atención al cliente y desarrollo de aplicaciones internas, con experiencia en bases de datos y resolución de incidencias de hardware y software. Me interesan la ciberseguridad, la nube y las experiencias digitales fáciles de usar.</p>
+            <a href="#experiencia" class="text-link">Conoce mi trayectoria <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-aside reveal">
+            <div class="about-card-title">MI FORMA DE TRABAJAR <span aria-hidden="true">✳</span></div>
+            <div class="about-principle"><span>01</span><div><h3>Entender primero.</h3><p>Escuchar el problema antes de abrir el editor.</p></div></div>
+            <div class="about-principle"><span>02</span><div><h3>Construir con intención.</h3><p>Soluciones útiles, claras y fáciles de mantener.</p></div></div>
+            <div class="about-principle"><span>03</span><div><h3>Nunca dejar de aprender.</h3><p>Siempre hay una forma mejor de hacerlo.</p></div></div>
+            <div class="about-stamp">SBF <span>↗</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stack-section" id="skills" aria-labelledby="skills-title">
+    <canvas id="project-mass-ring" aria-hidden="true"></canvas>
+      <div class="container">
+        <div class="section-kicker reveal"><span>02 / MI STACK</span><span class="kicker-line"></span><span>HERRAMIENTAS & CAPACIDADES</span></div>
+        <div class="section-heading-row reveal">
+          <h2 class="section-title" id="skills-title">Mis herramientas<span class="accent">.</span></h2>
+          <p>Un conjunto de tecnologías que sigo explorando y poniendo en práctica.</p>
+        </div>
+        <!-- Espacio anillo PS2 -->
+        <div class="stack-ring-space" aria-hidden="true"></div>
+        <div class="stack-grid">
+          <article class="stack-panel reveal">
+            <div class="stack-panel-heading"><span class="stack-panel-icon">{ }</span><div><p>01 / DESARROLLO</p><h3>Frontend</h3></div></div>
+            <div class="tech-list">
+              <span class="tech-chip"><img class="tech-code" src="img/tech/JavaScript.png" alt="" width="26" height="26">JavaScript</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/HTML.png" alt="" width="26" height="26">HTML</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/CSS.png" alt="" width="26" height="26">CSS</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/TypeScript.png" alt="" width="26" height="26">TypeScript</span>
+            </div>
+          </article>
+          <article class="stack-panel reveal">
+            <div class="stack-panel-heading"><span class="stack-panel-icon">&lt;/&gt;</span><div><p>02 / LÓGICA & DATOS</p><h3>Backend</h3></div></div>
+            <div class="tech-list">
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Python.png" alt="" width="26" height="26">Python</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Csharp.png" alt="" width="26" height="26">C#</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/C++.png" alt="" width="26" height="26">C++</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Java.png" alt="" width="26" height="26">Java</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/NET.png" alt="" width="26" height="26">.NET</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/SQL.png" alt="" width="26" height="26">SQL</span>
+            </div>
+          </article>
+          <article class="stack-panel reveal">
+            <div class="stack-panel-heading"><span class="stack-panel-icon">⌘</span><div><p>03 / ENTORNO</p><h3>Herramientas</h3></div></div>
+            <div class="tech-list">
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Github.png" alt="" width="26" height="26">GitHub</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Docker.png" alt="" width="26" height="26">Docker</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Linux.png" alt="" width="26" height="26">Linux</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/CiscoPKT.png" alt="" width="26" height="26">Cisco Packet Tracer</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Jupyter.png" alt="" width="26" height="26">Jupyter Notebook</span>
+              <span class="tech-chip"><img class="tech-code" src="img/tech/Python.png" alt="" width="26" height="26">Windows Server</span>
+            </div>
+          </article>
+        </div>
+        <div class="capabilities reveal" aria-label="Áreas de especialidad">
+          <div class="capabilities-label">MÁS ALLÁ DEL CÓDIGO <span>↘</span></div>
+          <div class="capability"><span>01</span><strong>Desarrollo web</strong></div>
+          <div class="capability"><span>02</span><strong>Bases de datos</strong></div>
+          <div class="capability"><span>03</span><strong>Ciberseguridad</strong></div>
+          <div class="capability"><span>04</span><strong>Nube & virtualización</strong></div>
+          <div class="capability"><span>05</span><strong>Diseño & UX/UI</strong></div>
+          <div class="capability"><span>06</span><strong>Soporte TI / Mantenimiento y Reparación</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section career-section" id="experiencia" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-kicker reveal"><span>03 / TRAYECTORIA</span><span class="kicker-line"></span><span>EXPERIENCIA & EDUCACIÓN</span></div>
+        <div class="section-heading-row reveal"><h2 class="section-title" id="experience-title">Mi recorrido en TI<span class="accent">.</span></h2><p>Cada proyecto y experiencia suma una nueva perspectiva.</p></div>
+        <div class="career-grid">
+          <div class="career-column reveal">
+            <div class="career-heading"><span class="career-heading-icon">↗</span><h3>Experiencia</h3><span>03 ETAPAS</span></div>
+            <div class="timeline">
+              <article class="timeline-entry"><span class="timeline-dot active"></span><div class="timeline-top"><span class="tag tag-current">ACTUAL</span><time>2025 — Presente</time></div><h4>Especialista en Soporte de TI · Técnico de TI Junior</h4><p>Mystic Tech</p></article>
+              <article class="timeline-entry"><span class="timeline-dot"></span><div class="timeline-top"><span class="tag">SOPORTE TÉCNICO</span><time>2023 — 2025</time></div><h4>Especialista en Soporte Técnico · Atención al Cliente</h4><p>Macoy Distribuidora</p></article>
+              <article class="timeline-entry"><span class="timeline-dot"></span><div class="timeline-top"><span class="tag">OPERACIONES</span><time>2023</time></div><h4>Asistente de Servicio al Cliente · Inventario y Logística</h4><p>Macoy Distribuidora</p></article>
+            </div>
+          </div>
+          <div class="career-column reveal">
+            <div class="career-heading"><span class="career-heading-icon">⌁</span><h3>Educación</h3><span>02 ETAPAS</span></div>
+            <div class="timeline">
+              <article class="timeline-entry"><span class="timeline-dot active"></span><div class="timeline-top"><span class="tag tag-current">EN PROGRESO</span><time>2023 — 2026</time></div><h4>Bachillerato en Ingeniería en Sistemas</h4><p>Universidad Autónoma de Centro América (UACA)</p></article>
+              <article class="timeline-entry"><span class="timeline-dot"></span><div class="timeline-top"><span class="tag">ESTUDIOS PREVIOS</span><time>2020</time></div><h4>Estudios de Física (sin finalizar)</h4><p>Universidad de Costa Rica (UCR)</p></article>
+            </div>
+            <div class="career-note"><span aria-hidden="true">✳</span><p>Siempre buscando aprender más.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="proyectos" aria-labelledby="projects-title">
+      <div id="project-tunnel"
+       aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-kicker reveal"><span>04 / PROYECTOS</span><span class="kicker-line"></span><span>TRABAJO SELECCIONADO</span></div>
+        <div class="section-heading-row projects-heading reveal"><h2 class="section-title" id="projects-title">Ideas hechas realidad<span class="accent">.</span></h2><p>Una selección de proyectos de software, web y redes que he desarrollado.</p></div>
+        <div class="project-toolbar reveal" role="group" aria-label="Filtrar proyectos">
+          <button type="button" class="filter-button active" data-filter="all" aria-pressed="true">Todos <span>06</span></button>
+          <button type="button" class="filter-button" data-filter="software" aria-pressed="false">Software <span>03</span></button>
+          <button type="button" class="filter-button" data-filter="web" aria-pressed="false">Web <span>01</span></button>
+          <button type="button" class="filter-button" data-filter="redes" aria-pressed="false">Redes <span>01</span></button>
+          <button type="button" class="filter-button" data-filter="soporte" aria-pressed="false">Soporte <span>01</span></button>
+          <span class="project-count" id="project-count" role="status" aria-live="polite">06 proyectos</span>
+        </div>
+        <div class="project-grid">
+          <article class="project-card project-featured reveal" data-category="software">
+            <div class="project-art art-cariari">
+                <img
+                src="img/proyectSoftware.png"
+                alt="Vista Previa Cariari Connect"
+                class="project-image"
+                loading="lazy"
+                />
+                <div class="art-watermark">01 / FEATURED</div>
+            </div>
+             <div class="project-body"><div class="project-meta"><span>01 / SOFTWARE</span><span class="project-arrow" aria-hidden="true">↗</span></div><h3>Cariari Connect</h3><p>Sistema de gestión de reportes, usuarios y equipos con roles diferenciados para administradores y usuarios.</p><div class="project-bottom"><div class="project-tags"><span>.NET</span><span>SQL</span></div><button type="button" class="project-detail" data-project="cariari">Ver detalles <span aria-hidden="true">↗</span></button></div></div>
+          </article>
+
+          <article class="project-card reveal" data-category="software">
+            <div class="project-art art-bark">
+                <img
+                src="img/proyectBarkBucks.png"
+                alt="Vista Previa Bark Bucks"
+                class="project-image"
+                loading="lazy"
+                />
+                <div class="art-watermark">02 / FEATURED</div>
+            </div>
+            <div class="project-body"><div class="project-meta"><span>02 / SOFTWARE</span><span class="project-arrow" aria-hidden="true">↗</span></div><h3>BarkBucks</h3><p>Simulación de un cajero con patrones de diseño orientados a objetos para gestionar órdenes y extras.</p><div class="project-bottom"><div class="project-tags"><span>Java</span><span>OOP</span></div><button type="button" class="project-detail" data-project="barkbucks">Ver detalles <span aria-hidden="true">↗</span></button></div></div>
+          </article>
+
+          <!-- <article class="project-card reveal" data-category="software">
+            <div class="project-art art-bark" aria-hidden="true"><div class="bark-shape shape-one"></div><div class="bark-shape shape-two"></div><div class="bark-console"><div class="bark-console-top"><span>BB</span><i>ORDER.EXE</i><b>● LIVE</b></div><div class="bark-console-body"><span>ORDER #0082</span><strong>Bark<span>Bucks</span></strong><div><small>BASE ORDER</small><b>₡ 5,000</b></div><div><small>EXTRAS ADDED</small><b>+ ₡ 1,250</b></div><footer><span>TOTAL</span><b>₡ 6,250</b></footer></div></div></div>
+            <div class="project-body"><div class="project-meta"><span>02 / SOFTWARE</span><span class="project-arrow" aria-hidden="true">↗</span></div><h3>BarkBucks</h3><p>Simulación de un cajero con patrones de diseño orientados a objetos para gestionar órdenes y extras.</p><div class="project-bottom"><div class="project-tags"><span>Java</span><span>OOP</span></div><button type="button" class="project-detail" data-project="barkbucks">Ver detalles <span aria-hidden="true">↗</span></button></div></div>
+          </article>
+        -->
+
+        <article class="project-card reveal" data-category="software">
+          <div class="project-art art-SO">
+            <img
+            src="img/proyectKernel.png"
+            alt="Vista Previa SO"
+            class="project-image"
+            loading="lazy"
+            />
+            <div class="art-watermark">03 / FEATURED</div>
+          </div>
+          <div class="project-body"><div class="project-meta"><span>03 / SOFTWARE</span><span class="project-arrow" aria-hidden="true">↗</span></div><h3>Simulador SO</h3><p>Simulador de procesos que administra CPU, RAM y SWAP con algoritmos de planificación.</p><div class="project-bottom"><div class="project-tags"><span>C#</span><span>Sistemas operativos</span></div><button type="button" class="project-detail" data-project="simulador">Ver detalles <span aria-hidden="true">↗</span></button></div></div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-art art-web">
+            <img
+            src="img/proyectPagina.png"
+            alt="Vista Previa Pagina Web"
+            class="project-image"
+            loading="lazy"
+            />
+            <div class="art-watermark">04 / FEATURED</div>
+          </div>
+          <div class="project-body"><div class="project-meta"><span>04 / WEB</span><span class="project-arrow" aria-hidden="true">↗</span></div><h3>Portafolio Web</h3><p>Mi espacio personal, desarrollado desde cero para poner en práctica diseño, estructura e interacción web.</p><div class="project-bottom"><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><button type="button" class="project-detail" data-project="portafolio">Ver detalles <span aria-hidden="true">↗</span></button></div></div>
+        </article>
+
+        <article class="project-card reveal" data-category="redes">
+          <div class="project-art art-redes">
+            <img
+            src="img/proyectCiscoMall.png"
+            alt="Vista Previa Cisco"
+            class="project-image"
+            loading="lazy"
+            />
+            <div class="art-watermark">05 / FEATURED</div>
+          </div>
+          <div class="project-body"><div class="project-meta"><span>05 / REDES</span><span class="project-arrow" aria-hidden="true">↗</span></div><h3>Centro Comercial</h3><p>Diseño y simulación de una red multisede con segmentación, enrutamiento y telefonía IP.</p><div class="project-bottom"><div class="project-tags"><span>Cisco Packet Tracer</span><span>Redes</span></div><button type="button" class="project-detail" data-project="centro">Ver detalles <span aria-hidden="true">↗</span></button></div></div>
+        </article>
+
+        <article class="project-card reveal" data-category="soporte">
+          <div class="project-art art-soporte">
+            <img
+            src="img/proyectReparacion.jpg"
+            alt="Vista Previa Reparacion"
+            class="project-image"
+            loading="lazy"
+            />
+            <div class="art-watermark">06 / FEATURED</div>
+          </div>
+          <div class="project-body"><div class="project-meta"><span>06 / SOPORTE</span><span class="project-arrow" aria-hidden="true">↗</span></div><h3>Reparación Equipos</h3><p>Reparación y mantenimiento de equipos de escritorio de oficina. Con diagnóstico y cambio de componentes. </p><div class="project-bottom"><div class="project-tags"><span>Soporte TI</span><span>Rep & Mant</span><span>Electrónica</span></div><button type="button" class="project-detail" data-project="reparacion">Ver detalles <span aria-hidden="true">↗</span></button></div></div>
+        </article>
+
+        </div>
+        <div class="project-outro reveal">Quieres ver más código? <a href="https://github.com/SheshoBF006" target="_blank" rel="noopener noreferrer">Visita mi GitHub <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contacto" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal"><div class="section-kicker"><span>05 / CONTACTO</span><span class="kicker-line"></span><span>CONVERSEMOS</span></div><h2 id="contact-title">Tienes una propuesta?<br><em>Hablemos.</em></h2><p>Un proyecto, una oportunidad o simplemente una buena conversación sobre tecnología. Mi bandeja de entrada está abierta.</p><div class="contact-big-arrow" aria-hidden="true">↗</div><div class="contact-socials"><a href="https://github.com/SheshoBF006" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/-giocaltes-/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+        <div class="contact-form-wrap reveal"><div class="form-header"><span>ENVÍAME UN MENSAJE</span><span class="form-deco" aria-hidden="true">✳</span></div><form id="contact-form" novalidate><div class="form-row"><label>Tu nombre <input type="text" name="user_name" autocomplete="name" placeholder="Cómo te llamas?" minlength="2" maxlength="100" required></label><label>Tu correo <input type="email" name="user_email" autocomplete="email" placeholder="nombre@ejemplo.com" maxlength="254" required></label></div><label>Asunto <input type="text" name="subject" placeholder="De qué hablamos?" maxlength="150" required></label><label>Mensaje <textarea name="message" placeholder="Cuéntame un poco sobre tu idea..." rows="5" maxlength="5000" required></textarea></label><div class="form-footer"><p id="form-status" class="form-status" role="status" aria-live="polite">Todos los campos son obligatorios.</p><button class="button button-dark" id="send-button" type="submit">Enviar mensaje <span aria-hidden="true">↗</span></button></div></form></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-layout"><a href="#inicio" class="footer-logo">GIOCALTES<span>//</span></a><p></p><div class="footer-right"><span>© <span id="footer-year">2026</span> Sergio Berrocal Fuentes</span><a href="#inicio">VOLVER ARRIBA ↑</a></div></div></footer>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="dialog-title"><div class="dialog-inner"><div class="dialog-top"><span id="dialog-category">PROYECTO / DETALLE</span><button id="dialog-close" class="dialog-close" type="button" aria-label="Cerrar detalles">✕</button></div><span class="dialog-number" id="dialog-number">01 / 05</span><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-label">TECNOLOGÍAS & CONCEPTOS</div><div class="dialog-tags" id="dialog-tags"></div><div class="dialog-bottom">
+    <buttton type="button" class="dialog-img" id="dialog-img" aria-label="Ampliar Imagen"> <img id="dialog-preview" class="dialog-preview" alt="Vista previa del proyecto"/>
+    <span class="dialog-zoom-hint" aria-hidden="true">
+      ⤢ Ampliar imagen
+    </span>
+  </buttton>
+  <span>GIOCALTES // PROJECT FILE</span><button type="button" id="dialog-done">Volver a proyectos ↗</button></div></div></dialog>
+  <dialog
+  id="image-lightbox"
+  class="image-lightbox"
+  aria-label="Imagen ampliada del proyecto"
+  >
+    <div class="lightbox-content">
+      <button
+      type="button"
+      id="lightbox-close"
+      class="lightbox-close"
+      aria-label="Cerrar imagen ampliada"
+      >X</button>
+
+      <img
+      id="lightbox-image"
+      alt="Imagen amplida del proyecto"
+      />
+    </div>
+</dialog>
+
+</body>
+</html>
